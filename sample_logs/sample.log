@@ -1,0 +1,6 @@
+2025-06-12 10:01:22 INFO  api-gateway started on :8080
+2025-06-12 10:03:11 ERROR payments-svc OutOfMemoryError: Java heap space at com.pay.Worker.run
+2025-06-12 10:03:12 ERROR payments-svc Pod payments-7f restarted (CrashLoopBackOff)
+2025-06-12 10:05:40 WARN  db-primary slow query 8.2s on orders table
+2025-06-12 10:07:01 ERROR auth-svc 401 spike: 4200 failed logins from 10.2.3.0/24 in 60s
+2025-06-12 10:09:55 CRITICAL disk-monitor /var/log at 98% on node-12
